@@ -21,7 +21,11 @@ body {
 /* NAVBAR */
 /* ================= */
 .navbar {
+<<<<<<< HEAD
   background: #1aac15;
+=======
+  background: #2c3e7a;
+>>>>>>> master
   color: white;
   position: sticky;
   top: 0;
@@ -56,7 +60,11 @@ body {
 }
 
 .nav-menu a:hover {
+<<<<<<< HEAD
   color: #d4ffd4;
+=======
+  color: #d4e0ff;
+>>>>>>> master
 }
 
 /* ================= */
@@ -176,7 +184,11 @@ textarea:focus {
 /* BUTTON */
 /* ================= */
 button {
+<<<<<<< HEAD
   background: #1aac15;
+=======
+  background: #2c3e7a;
+>>>>>>> master
   color: white;
   padding: 12px;
   border: none;
@@ -186,7 +198,11 @@ button {
 }
 
 button:hover {
+<<<<<<< HEAD
   background: #158f11;
+=======
+  background: #1a264a;
+>>>>>>> master
   cursor: pointer;
 }
 
