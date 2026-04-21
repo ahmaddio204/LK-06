@@ -56,7 +56,7 @@ body {
 }
 
 .nav-menu a:hover {
-  color: #b8c4e6;
+  color: #d4ffd4;
 }
 
 /* ================= */
@@ -73,7 +73,7 @@ body {
   height: 150px;
   border-radius: 50%;
   object-fit: cover;
-  border: 4px solid #2c3e7a;
+  border: 4px solid #1aac15;
   margin-bottom: 10px;
 }
 
@@ -114,7 +114,7 @@ article:hover {
 /* TYPOGRAPHY */
 /* ================= */
 h2 {
-  color: #2c3e7a;
+  color: #1aac15;
   margin-bottom: 15px;
   font-size: 24px;
 }
@@ -168,7 +168,7 @@ textarea {
 input:focus,
 select:focus,
 textarea:focus {
-  border-color: #2c3e7a;
+  border-color: #1aac15;
   outline: none;
 }
 
